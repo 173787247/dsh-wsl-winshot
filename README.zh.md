@@ -1,5 +1,7 @@
 # dsh-wsl-winshot
 
+> **DSH 0.3.0-rc.1：** 已适配 DeepSeek Harness `0.3.0-rc.1`（`engines.dsh: ^0.3.0-rc.1`）。
+
 > 把指定的 Windows 窗口截图存入 WSL 文件，可按进程号或窗口句柄指定。
 
 DeepSeek Harness 插件：Capture a specific Windows window to a WSL file, by process id or window handle.
@@ -45,8 +47,8 @@ npm test
 | 字段 | 值 |
 |------|----|
 | **插件** | `dsh-wsl-winshot` **0.1.0** |
-| **最低 dsh** | ≥ **0.1.2**（Web UI 一次性 `?token=`，Windows 中继 `:3081`） |
-| **最新验证** | 以 [dsh-wsl-kit 兼容性](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) 为准（当前 **`0.2.3-alpha.4`**）— 套件唯一真源 |
+| **最低 dsh** | ≥ **0.3.0-rc.1**（Web UI 一次性 `?token=`，Windows 中继 `:3081`） |
+| **最新验证** | 以 [dsh-wsl-kit 兼容性](https://github.com/173787247/dsh-wsl-kit#compatibility-2026-09) 为准（当前 **`0.3.0-rc.1`**）— 套件唯一真源 |
 | **套件档位** | `full` 或单独安装 |
 
 ## 许可
